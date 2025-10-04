@@ -1,0 +1,5 @@
+{
+  "name": "Green Hops Brewery Chatbot",
+  "description": "A friendly chatbot to answer all your questions about Green Hops Brewery, its unique craft beers, location, events, and more. Powered by Gemini.",
+  "requestFramePermissions": []
+}
